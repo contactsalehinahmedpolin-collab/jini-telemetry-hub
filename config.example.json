@@ -1,0 +1,6 @@
+{
+  "company": "Sapphire Lead",
+  "current_mrr_usd": 9000,
+  "goal_mrr_usd": 50000,
+  "db_path": "./data/agent-data.db"
+}
